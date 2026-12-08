@@ -1,0 +1,40 @@
+Reference,Qty,Value,Footprint,Datasheet,Description
+BT1,1,CR2032,Battery:BatteryHolder_Keystone_1060_1x2032,~,Multiple-cell battery
+"C1,C4,C5,C6,C7,C8,C9,C12,C19,C22,C32,C91",12,100nF,Capacitor_SMD:C_0805_2012Metric,~,Unpolarized capacitor
+C2,1,1uF,Capacitor_SMD:C_0805_2012Metric,~,Unpolarized capacitor
+C3,1,10uF,Capacitor_SMD:C_0805_2012Metric,~,Unpolarized capacitor
+C10,1,470uF,Capacitor_SMD:C_0805_2012Metric,~,Unpolarized capacitor
+C11,1,100uF,Capacitor_SMD:C_0805_2012Metric,~,Unpolarized capacitor
+"C20,C31,C90",3,100uF,Capacitor_SMD:CP_Elec_3x5.3,~,Polarized capacitor
+C21,1,330uF,Capacitor_SMD:CP_Elec_3x5.3,~,Polarized capacitor
+C30,1,470uF,Capacitor_SMD:CP_Elec_3x5.3,~,Polarized capacitor
+"D1,D3",2,SS34,Diode_SMD:D_SMA,~,Schottky diode
+D2,1,SS34,Diode_SMD:D_SMB,~,Schottky diode
+D4,1,SM712_SOT23,Package_TO_SOT_SMD:SOT-23,https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf,"7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
+"D5,D6",2,LED,LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder,~,Light emitting diode
+F1,1,POLYFUSE,Fuse:Fuse_0402_1005Metric,~,"Fuse, small symbol"
+J1,1,Screw_Terminal_01x02,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",~,"Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+J2,1,DEBUG HEADER,Connector_PinHeader_1.00mm:PinHeader_1x06_P1.00mm_Vertical_SMD_Pin1Right,~,"Generic connector, single row, 01x06, script generated"
+J3,1,A7670C_HEADER,Connector_PinHeader_1.00mm:PinHeader_1x07_P1.00mm_Vertical_SMD_Pin1Left,~,"Generic connector, single row, 01x07, script generated"
+J4,1,Micro_SD_Card_Det2,Connector_Card:microSD_HC_Molex_104031-0811,https://www.hirose.com/en/product/document?clcode=&productname=&series=DM3&documenttype=Catalog&lang=en&documentid=D49662_en,Micro SD Card Socket with two card detection pins
+J5,1,Screw_Terminal_01x02,TerminalBlock:TerminalBlock_Xinya_XY308-2.54-2P_1x02_P2.54mm_Horizontal,~,"Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+J6,1,SPI EXPANSION HEADER,Connector_PinHeader_1.00mm:PinHeader_1x06_P1.00mm_Vertical_SMD_Pin1Left,~,"Generic connector, single row, 01x06, script generated"
+"L1,L2",2,33uH,Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder,~,Inductor
+"Q1,Q2,Q3,Q4",4,BC847,Package_TO_SOT_SMD:SOT-23,http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657,"0.1A Ic, 45V Vce, NPN Transistor, SOT-23"
+R1,1,1k,Resistor_SMD:R_0805_2012Metric,~,Resistor
+R2,1,1.68K,Resistor_SMD:R_0805_2012Metric,~,Resistor
+"R3,R4,R8,R10",5,10K,Resistor_SMD:R_0805_2012Metric,~,Resistor
+"R5,R6",2,4.7K,Resistor_SMD:R_0805_2012Metric,~,Resistor
+R7,1,120R,Resistor_SMD:R_0805_2012Metric,~,Resistor
+R9,1,100K,Resistor_SMD:R_0805_2012Metric,~,Resistor
+"R11,R14,R15",3,1K,Resistor_SMD:R_0805_2012Metric,~,Resistor
+R12,1,10k,Resistor_SMD:R_0805_2012Metric,~,Resistor
+R13,1,1k,Resistor_SMD:R_0805_2012Metric,~,Resistor
+U1,1,ESP32-S3-MINI-1,RF_Module:ESP32-S2-MINI-1,https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf,"RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, SMD, onboard antenna"
+U2,1,DS3231MZ,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,http://datasheets.maximintegrated.com/en/ds/DS3231M.pdf,"±5ppm, I2C Real-Time Clock SOIC-8"
+U3,1,BMP280,Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering,https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMP280-DS001.pdf,"Absolute Barometric Pressure Sensor, LGA-8"
+U4,1,LM2596S-3.3,Package_TO_SOT_SMD:TO-263-5_TabPin3,http://www.ti.com/lit/ds/symlink/lm2596.pdf,"3.3V 3A Step-Down Voltage Regulator, TO-263"
+U5,1,MAX3485,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm,https://datasheets.maximintegrated.com/en/ds/MAX3483-MAX3491.pdf,"True RS-485/RS-422, 10Mbps, Slew-Rate Limited, with low-power shutdown, with receiver/driver enable, 32 receiver drive capacitity, DIP-8 and SOIC-8"
+U6,1,TPL5010,Package_TO_SOT_SMD:SOT-23-6,http://www.ti.com/lit/ds/symlink/tpl5010.pdf,"Timer, Nano Power, Watchdog, 35 nA, 100 ms to 7200 s, VDD 1.8V to 5.5V, Iout max 1mA"
+U7,1,LM2596S-ADJ,Package_TO_SOT_SMD:TO-263-5_TabPin3,http://www.ti.com/lit/ds/symlink/lm2596.pdf,"3.3V 3A Step-Down Voltage Regulator, TO-263"
+U8,1,CH340C,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf,"USB serial converter, crystal-less, UART, SOIC-16"
